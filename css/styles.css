@@ -2628,3 +2628,60 @@ img{
   height: auto;
   max-width: 100%;
 }
+
+
+/* =========================================================
+   GRILA DE PRETURI PENTRU 5 ABONAMENTE
+   ---------------------------------------------------------
+   Regula veche era repeat(4, 1fr). Cu al cincilea card (Elevi) ar fi
+   iesit 4 carduri pe un rand si unul singur dedesubt; pe tableta 2+2+1.
+
+   Ordinea din HTML pune abonamentul de elevi pe pozitia 3 din 5, deci:
+   - desktop, 5 coloane  -> e exact in centrul randului
+   - telefon, 1 coloana  -> e al treilea din cinci, tot la mijloc
+   - intre ele, niciun card nu ramane orfan pe un rand
+   ========================================================= */
+.price-grid{ grid-template-columns: repeat(5, minmax(0, 1fr)); }
+
+/* pe 5 coloane cardurile sunt mai inguste: pretul si titlul un pic mai mici */
+.price-grid .price-card .ph{ padding: 20px 18px 8px; }
+.price-grid .price-card .list{ padding: 10px 18px 20px; }
+.price-grid .price-card h3{ font-size: 16.5px; line-height: 1.3; }
+/* Pe 5 coloane unele titluri incap pe un rand, altele pe doua, iar pretul
+   ar sari cu 22px intre carduri. Rezervam mereu doua randuri ca preturile
+   si listele sa porneasca de la aceeasi inaltime in toate cardurile. */
+@media (min-width: 1181px){
+  .price-grid .price-card h3{ min-height: calc(2 * 1.3em); }
+}
+.price-grid .price-card .value{ font-size: clamp(26px, 2.3vw, 33px); white-space: nowrap; }
+
+/* ecrane medii: 3 sus + 2 jos, randul de jos centrat (grila de 6, fiecare card = 2) */
+@media (max-width: 1180px){
+  .price-grid{ grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .price-grid > .price-card{ grid-column: span 2; }
+  .price-grid > .price-card:nth-child(4){ grid-column: 2 / span 2; }
+  .price-grid .price-card h3{ font-size: 18px; }
+  /* In 3+2, cu ordinea din HTML elevii ar ajunge la capatul randului de sus.
+     Ii mutam vizual pe pozitia din mijloc a primului rand. Cardurile nu au
+     elemente focalizabile, deci ordinea de citire nu afecteaza navigarea. */
+  .price-grid > .price-card:nth-child(1){ order: 1; }
+  .price-grid > .price-card:nth-child(3){ order: 2; }
+  .price-grid > .price-card:nth-child(2){ order: 3; }
+  .price-grid > .price-card:nth-child(4){ order: 4; }
+  .price-grid > .price-card:nth-child(5){ order: 5; }
+}
+
+/* tableta: 2 coloane, ultimul card pe toata latimea ca sa nu ramana singur */
+@media (max-width: 980px){
+  .price-grid{ grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .price-grid > .price-card,
+  .price-grid > .price-card:nth-child(4){ grid-column: auto; order: 0; }
+  .price-grid > .price-card:nth-child(n){ order: 0; }
+  .price-grid > .price-card:last-child{ grid-column: 1 / -1; }
+}
+
+/* telefon: o coloana */
+@media (max-width: 560px){
+  .price-grid{ grid-template-columns: 1fr; }
+  .price-grid > .price-card:last-child{ grid-column: auto; }
+}
