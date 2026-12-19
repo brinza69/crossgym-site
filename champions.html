@@ -275,7 +275,7 @@
       "@type": "ItemList",
       "@id": "https://www.crossgymtargoviste.com/champions#lista",
       "name": "Campionii CrossGym Târgoviște",
-      "numberOfItems": 12,
+      "numberOfItems": 13,
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -420,6 +420,18 @@
               "@id": "https://www.crossgymtargoviste.com/#healthclub"
             }
           }
+        },
+        {
+          "@type": "ListItem",
+          "position": 13,
+          "item": {
+            "@type": "Person",
+            "name": "Simion Robert",
+            "description": "Locul 1 la Valahia Warriors Championship 2026, Men's Physique, Open Clasa A",
+            "affiliation": {
+              "@id": "https://www.crossgymtargoviste.com/#healthclub"
+            }
+          }
         }
       ]
     }
@@ -455,6 +467,11 @@
     }
     @media (max-width:1100px){ .champs-grid{ grid-template-columns:repeat(2,1fr); } }
     @media (max-width:700px){ .champs-grid{ grid-template-columns:1fr; } }
+    /* Ultimul card, daca ramane singur pe rand, sta centrat */
+    @media (min-width:1101px){ .champ:last-child:nth-child(3n+1){ grid-column:2; } }
+    @media (min-width:701px) and (max-width:1100px){
+      .champ:last-child:nth-child(odd){ grid-column:1 / -1; justify-self:center; width:calc(50% - 13px); }
+    }
 
     /* Card cu glow + lift */
     .champ{
@@ -809,6 +826,24 @@
         <h3>Cristina-Maria</h3>
         <span class="role">Vicecampioană · Wellness</span>
         <p class="muted">Campionatul Național de Culturism și Fitness</p>
+      </div>
+    </article>
+
+    <!-- Simion Robert – Valahia Warriors 2026 -->
+    <article class="champ reveal">
+      <div class="champ-media">
+        <img
+          src="assets/champs/simion-robert-locul-1-valahia-warriors-2026.webp"
+          alt="Simion Robert – Locul 1 la Valahia Warriors Championship 2026, Men's Physique Open Clasa A"
+          class="champ-photo" loading="lazy" decoding="async"
+          style="object-position:center 20%;"
+          width="1000" height="1250">
+        <span class="tag-rank">Locul 1</span>
+      </div>
+      <div class="champ-body">
+        <h3>Simion Robert</h3>
+        <span class="role">Men's Physique · Open Clasa A</span>
+        <p class="muted">Valahia Warriors Championship 2026</p>
       </div>
     </article>
   </div>
