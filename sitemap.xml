@@ -11,11 +11,11 @@
   <!-- Homepage -->
   <url>
     <loc>https://www.crossgymtargoviste.com/</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://www.crossgymtargoviste.com/assets/hero/landing.jpg</image:loc>
+      <image:loc>https://www.crossgymtargoviste.com/assets/hero/sala-crossgym-targoviste-1920.webp</image:loc>
       <image:title>Sala CrossGym Târgoviște</image:title>
     </image:image>
     <image:image>
@@ -64,6 +64,18 @@
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://www.crossgymtargoviste.com/assets/coaches/iulian-nedelcu-antrenor-crossgym.webp</image:loc>
+      <image:title>Iulian Nedelcu – antrenor CrossGym Târgoviște; multiplu campion național, participant Olympia Amateur</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.crossgymtargoviste.com/assets/coaches/andrei-alexandrescu-antrenor-sala-crossgym-targoviste.webp</image:loc>
+      <image:title>Andrei Alexandrescu – antrenor CrossGym Târgoviște, vicecampion mondial; campion european și național</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.crossgymtargoviste.com/assets/coaches/ioana-zaharia-antrenoare-crossgym.webp</image:loc>
+      <image:title>Ioana – antrenoare CrossGym Târgoviște; transformări sănătoase, tonifiere și condiție</image:title>
+    </image:image>
   </url>
 
   <!-- Despre noi -->
@@ -77,24 +89,104 @@
   <!-- Campioni -->
   <url>
     <loc>https://www.crossgymtargoviste.com/champions</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://www.crossgymtargoviste.com/assets/champs/andrei-alexandrescu-vicecampion-mondial.webp</image:loc>
+      <image:title>Andrei Alexandrescu – Vicecampion Mondial la Culturism</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.crossgymtargoviste.com/assets/champs/iulian-nedelcu-olympia-amateur-2022.webp</image:loc>
+      <image:title>Iulian Nedelcu – Sportiv CrossGym, medalie la Olympia Amateur 2022 și multiplu campion național</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.crossgymtargoviste.com/assets/champs/stefanescu-catalin-campion-absolut-grand-prix-romania.webp</image:loc>
+      <image:title>Ștefănescu Cătălin – Campion Absolut la Grand Prix România</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.crossgymtargoviste.com/assets/champs/nicolescu-claudia-campioana-absoluta-bodyfitness.webp</image:loc>
+      <image:title>Nicolescu Claudia – Campioana Absolută la BodyFitness</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.crossgymtargoviste.com/assets/champs/simion-robert-locul-1-valahia-warriors-2026.webp</image:loc>
+      <image:title>Simion Robert – Locul 1 la Valahia Warriors Championship 2026, Men's Physique Open Clasa A</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.crossgymtargoviste.com/assets/champs/dragos-antonio-locul-2-cupa-romaniei-bodybuilding.webp</image:loc>
+      <image:title>Dragoș Antonio – Locul 2 (Vicecampion) la Cupa României, Bodybuilding</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.crossgymtargoviste.com/assets/champs/ianis-ciurezu-locul-3-campionatul-national.webp</image:loc>
+      <image:title>Ianis Ciurezu – Locul 3 la Campionatul Național de Culturism și Fitness</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.crossgymtargoviste.com/assets/champs/tudorache-catalin-vicecampion-locul-2-cupa-romaniei.webp</image:loc>
+      <image:title>Tudorache Cătălin – Vicecampion (Locul 2) la Cupa României</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.crossgymtargoviste.com/assets/champs/simion-cristi-finalist-locul-4-cupa-romaniei.webp</image:loc>
+      <image:title>Simion Cristi – Finalist (Locul 4) la Cupa României</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.crossgymtargoviste.com/assets/champs/joitoiu-robert-campion-national-locul-1.webp</image:loc>
+      <image:title>Joițoiu Robert – Campion Național, Locul 1 la Campionatul Național de Culturism și Fitness</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.crossgymtargoviste.com/assets/champs/alex-stanescu-vicecampion-locul-2-cupa-romaniei.webp</image:loc>
+      <image:title>Alex Stănescu – Vicecampion, Locul 2 la Cupa României</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.crossgymtargoviste.com/assets/champs/cristina-maria-vicecampioana-locul-2-campionat-national.webp</image:loc>
+      <image:title>Cristina-Maria – Vicecampioană Wellness, Locul 2 la Campionatul Național de Culturism și Fitness</image:title>
+    </image:image>
   </url>
 
   <!-- Galerie -->
   <url>
     <loc>https://www.crossgymtargoviste.com/gallery</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
-      <image:loc>https://www.crossgymtargoviste.com/assets/gallery/zona-free-weights-crossgym-targoviste.webp</image:loc>
-      <image:title>Zona free weights CrossGym Târgoviște</image:title>
+      <image:loc>https://www.crossgymtargoviste.com/assets/about-gallery/galerie-detaliu-sala-crossgym-targoviste.webp</image:loc>
+      <image:title>Detaliu sală CrossGym Târgoviște</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://www.crossgymtargoviste.com/assets/gallery/antrenamente-grup-crossgym-targoviste.webp</image:loc>
-      <image:title>Antrenamente de grup la CrossGym Târgoviște</image:title>
+      <image:loc>https://www.crossgymtargoviste.com/assets/about-gallery/galerie-zona-greutati-crossgym-targoviste.webp</image:loc>
+      <image:title>Zona greutăți CrossGym Târgoviște</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.crossgymtargoviste.com/assets/about-gallery/zona-intrare-sala-crossgym-targoviste.webp</image:loc>
+      <image:title>Intrare sală CrossGym Târgoviște</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.crossgymtargoviste.com/assets/about-gallery/zona-centrala-sala-crossgym-targoviste.webp</image:loc>
+      <image:title>Zona centrală sală CrossGym</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.crossgymtargoviste.com/assets/about-gallery/zona-bench-sala-crossgym-targoviste.webp</image:loc>
+      <image:title>Zona bench CrossGym</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.crossgymtargoviste.com/assets/about-gallery/zona-picioare-sala-crossgym-targoviste.webp</image:loc>
+      <image:title>Zona picioare CrossGym</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.crossgymtargoviste.com/assets/about-gallery/zona-continuare-picioare-sala-crossgym-targoviste.webp</image:loc>
+      <image:title>Zona picioare – continuare</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.crossgymtargoviste.com/assets/about-gallery/zona-scripeti-sala-crossgym-targoviste.webp</image:loc>
+      <image:title>Zona scripeți CrossGym</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.crossgymtargoviste.com/assets/about-gallery/galerie-sala-cardio-crossgym-targoviste.webp</image:loc>
+      <image:title>Sala cardio CrossGym Târgoviște</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.crossgymtargoviste.com/assets/about-gallery/zona-cardio-overview-sala-crossgym-targoviste.webp</image:loc>
+      <image:title>Zona cardio – overview</image:title>
     </image:image>
   </url>
 

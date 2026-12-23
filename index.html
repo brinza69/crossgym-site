@@ -79,7 +79,8 @@
        Preload pentru subsetul latin: e nevoie de el imediat, la primul text randat. -->
   <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/fonts.css?v=bd904dfb">
-  <link rel="preload" as="image" href="/assets/hero/landing.jpg" fetchpriority="high">
+  <link rel="preload" as="image" href="/assets/hero/sala-crossgym-targoviste-mobil.webp" type="image/webp" media="(max-width:700px) and (max-aspect-ratio:3/4)" fetchpriority="high">
+  <link rel="preload" as="image" href="/assets/hero/sala-crossgym-targoviste-1920.webp" type="image/webp" media="not all and (max-width:700px) and (max-aspect-ratio:3/4)" fetchpriority="high">
   <link rel="stylesheet" href="css/styles.css?v=3ce256f5">
 
   <!-- OG (previzualizare link pentru social media) -->
@@ -417,6 +418,9 @@
   <script defer src="js/main.js?v=4296b3c0"></script>
 
   <style>
+    /* Poza din hero: varianta mica pe telefon (aceleasi conditii ca la preload) */
+    .hero-landing{ --hero:url('/assets/hero/sala-crossgym-targoviste-1920.webp'); }
+    @media (max-width:700px) and (max-aspect-ratio:3/4){ .hero-landing{ --hero:url('/assets/hero/sala-crossgym-targoviste-mobil.webp'); } }
 /* ... păstrat identic ... */
 .showcase-grid {
   display: grid;
@@ -477,7 +481,7 @@
 </header>
 
 <!-- ====================== HERO ====================== -->
-<section class="hero hero-landing" style="--hero:url('/assets/hero/landing.jpg')">
+<section class="hero hero-landing">
   <div class="hero-overlay"></div>
   <div class="hero-lines"></div>
 
@@ -530,9 +534,9 @@
                 data-pop="video"
                 data-src-webm="assets/videos/tur-sala-actualizat.webm"
                 data-src-mp4="assets/videos/tur-sala-actualizat.mp4"
-                data-poster="assets/videos/tur-poster.jpg"
+                data-poster="assets/videos/tur-poster.webp"
                 aria-label="Redă tur video al sălii în fereastră">
-          <img src="assets/videos/tur-poster.jpg" alt="Previzualizare tur video al sălii" loading="lazy" / width="1000" height="562" decoding="async">
+          <img src="assets/videos/tur-poster.webp" alt="Previzualizare tur video al sălii" loading="lazy" / width="1000" height="562" decoding="async">
         </button>
         <div class="cap">
           <div class="t">Tur al sălii</div>
@@ -668,28 +672,28 @@
       <!-- carduri imagini ... (nicio schimbare funcțională) -->
       <article class="panel insp-card">
         <div class="ratio r-4x5">
-          <img src="assets/inspire/forta-determinare-antrenament-crossgym.jpg" alt="Forță și determinare la CrossGym Târgoviște – depășește limitele prin antrenament" / width="256" height="384" decoding="async" loading="lazy">
+          <img src="assets/inspire/forta-determinare-antrenament-crossgym.webp" alt="Forță și determinare la CrossGym Târgoviște – depășește limitele prin antrenament" / width="256" height="384" decoding="async" loading="lazy">
           <div class="cap"><div class="t">Forță și Determinare</div><div class="d">Depășește-ți limitele cu fiecare repetare</div></div>
         </div>
       </article>
 
       <article class="panel insp-card">
         <div class="ratio r-4x5">
-          <img src="assets/inspire/putere-feminina-crossgym.jpg" alt="Putere feminină la CrossGym – demonstrează că nu există limite" / width="256" height="384" decoding="async" loading="lazy">
+          <img src="assets/inspire/putere-feminina-crossgym.webp" alt="Putere feminină la CrossGym – demonstrează că nu există limite" / width="256" height="384" decoding="async" loading="lazy">
           <div class="cap"><div class="t">Putere Feminină</div><div class="d">Demonstrează că nu există limite</div></div>
         </div>
       </article>
 
       <article class="panel insp-card">
         <div class="ratio r-4x5">
-          <img src="assets/inspire/energie-grup-crossgym.jpg" alt="Energie de grup în antrenamentele CrossGym – împreună suntem mai puternici" / width="256" height="384" decoding="async" loading="lazy">
+          <img src="assets/inspire/energie-grup-crossgym.webp" alt="Energie de grup în antrenamentele CrossGym – împreună suntem mai puternici" / width="256" height="384" decoding="async" loading="lazy">
           <div class="cap"><div class="t">Energie de Grup</div><div class="d">Împreună suntem mai puternici</div></div>
         </div>
       </article>
 
       <article class="panel insp-card">
         <div class="ratio r-4x5">
-          <img src="assets/inspire/intensitate-maxima-antrenament-crossgym.jpg" alt="Intensitate maximă la CrossGym Târgoviște – fiecare antrenament contează" / width="256" height="384" decoding="async" loading="lazy">
+          <img src="assets/inspire/intensitate-maxima-antrenament-crossgym.webp" alt="Intensitate maximă la CrossGym Târgoviște – fiecare antrenament contează" / width="256" height="384" decoding="async" loading="lazy">
           <div class="cap"><div class="t">Intensitate Maximă</div><div class="d">Fiecare antrenament contează</div></div>
         </div>
       </article>
